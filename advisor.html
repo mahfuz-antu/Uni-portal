@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become an Advisor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">University Portal</div>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="universities.html">University</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apply.html">Apply Now</a></li>
+        <li><a href="advisor.html" class="active">Become an Advisor</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Join as a University Advisor</h1>
+    <p>Help guide students to choose the right courses and universities. Apply below to become an advisor.</p>
+    <form class="form-box">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Your Name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <label for="experience">Relevant Experience:</label>
+      <textarea id="experience" rows="5" placeholder="Describe your experience..." required></textarea>
+      <button type="submit">Apply Now</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 University Portal</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply Now</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">University Portal</div>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="universities.html">University</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="apply.html" class="active">Apply Now</a></li>
+        <li><a href="advisor.html">Become an Advisor</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Apply to Your Dream University</h1>
+    <form class="form-box">
+      <label for="fullName">Full Name:</label>
+      <input type="text" id="fullName" placeholder="Your Full Name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <label for="course">Preferred Course:</label>
+      <select id="course" required>
+        <option value="">Select a course</option>
+      </select>
+      <label for="university">Preferred University:</label>
+      <select id="university" required>
+        <option value="">Select a university</option>
+      </select>
+      <button type="submit">Submit Application</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 University Portal</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
